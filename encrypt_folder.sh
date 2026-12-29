@@ -9,7 +9,7 @@ fi
 
 read -p "are you sure you want to encrypt $1 (y or N) : " option
 
-if [[ ${option,,} -ne "y"]]; then
+if [[ ${option,,} -ne "y" ]]; then
 	exit
 fi
 
