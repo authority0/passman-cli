@@ -1,7 +1,15 @@
 #!/bin/bash
 
-if [[ $# != 1 || ! -d $1 ]]; then 
+forbidden=".private"
+
+if [[ $# != 1 || ! -d $1 || $1 == $forbidden ]]; then 
 	echo "$0 [bank folder]"
+	exit
+fi
+
+read -p "are you sure you want to encrypt $1 (y or N) : " option
+
+if [[ ${option,,} -ne "y"]]; then
 	exit
 fi
 
