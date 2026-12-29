@@ -1,5 +1,5 @@
 # passman-cli
-post quantum local password managment tooling <in development>
+post quantum local password managment tooling \<in development\>
 
 prerequisutes
 - gcc
